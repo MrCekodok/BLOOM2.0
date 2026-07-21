@@ -1,0 +1,85 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400..700;1,400..700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", Georgia, serif;
+  
+  --color-beige-warm: #EBF5FB;
+  --color-beige-cream: #E8F5E9;
+  --color-blush: #C8E6C9;
+  --color-rose-pastel: #E8F5E9;
+  --color-rose-dusty: #2E7D32;
+  --color-rose-dark: #1B5E20;
+  --color-brown-muted: #4E6E58;
+  --color-brown-dark: #1B3022;
+  --color-green-soft: #E8F8F5;
+  --color-green-leaf: #2ECC71;
+  --color-emerald-750: #047857;
+  --color-emerald-850: #065F46;
+  --color-emerald-950: #022c22;
+  
+  --animate-soft-pulse: soft-pulse 4s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+  --animate-breath: breath 8s ease-in-out infinite;
+}
+
+@keyframes soft-pulse {
+  0%, 100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: .96;
+    transform: scale(1.006);
+  }
+}
+
+@keyframes breath {
+  0%, 100% {
+    transform: scale(0.95);
+    filter: drop-shadow(0 4px 12px rgba(16, 185, 129, 0.12));
+  }
+  50% {
+    transform: scale(1.16);
+    filter: drop-shadow(0 12px 30px rgba(16, 185, 129, 0.32));
+  }
+}
+
+@keyframes glitter-pulse {
+  0%, 100% {
+    transform: scale(0.8) rotate(0deg);
+    opacity: 0.6;
+    filter: drop-shadow(0 0 1px #2ECC71);
+  }
+  50% {
+    transform: scale(1.2) rotate(10deg);
+    opacity: 1;
+    filter: drop-shadow(0 0 5px #58D68D);
+  }
+}
+
+.animate-glitter {
+  animation: glitter-pulse 1.8s ease-in-out infinite;
+}
+
+body {
+  background: linear-gradient(135deg, #E2ECE9 0%, #D3E4DE 50%, #C2D6CE 100%);
+  color: #1B3022;
+  font-family: var(--font-sans);
+  min-height: 100vh;
+}
+
+/* Custom soft glow for icons */
+.icon-glow {
+  text-shadow: 0 0 12px rgba(46, 204, 113, 0.7);
+}
+
+/* Base custom interactive effects */
+.custom-card-hover {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.custom-card-hover:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 24px -10px rgba(46, 204, 113, 0.08);
+}
