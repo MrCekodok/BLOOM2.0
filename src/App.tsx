@@ -13,6 +13,7 @@ import { Language, translate } from "./translations";
 import LogoutScreen from "./components/LogoutScreen";
 import { motion } from "motion/react";
 import SeedSelection from "./components/SeedSelection";
+import Footer from "./components/Footer";
 
 export default function App() {
   const [logs, setLogs] = useState<LogEntry[]>([]);
@@ -948,11 +949,8 @@ export default function App() {
           </>
         )}
  
-        {/* Footer info branding */}
-        <div className="text-center text-[10px] text-emerald-900/80 font-bold pt-1 select-none relative z-10">
-          Bloom • Supporting SDG Goal 3: Ensure healthy lives and promote well-being for all at all ages. 🌱
-        </div>
- 
+        <Footer language={language} />
+
       </div>
       
       {/* Interactive Onboarding Tour Guide */}
