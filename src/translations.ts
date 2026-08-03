@@ -186,10 +186,7 @@ export const TRANSLATIONS = {
     notifTimeLabel: "Preferred Time:",
     notifStatusLabel: "Status:",
     notifEnabledLabel: "Reminders Enabled",
-    notifSuccessUpdate: "Notification preferences saved!",
-
-    // Footer
-    footerTagline: "Supporting SDG Goal 3 — healthy lives and well-being for all ages.",
+    notifSuccessUpdate: "Notification preferences saved!"
   },
   ms: {
     appName: "Bloom",
@@ -365,10 +362,7 @@ export const TRANSLATIONS = {
     notifTimeLabel: "Waktu Pilihan:",
     notifStatusLabel: "Status:",
     notifEnabledLabel: "Peringatan Diaktifkan",
-    notifSuccessUpdate: "Tetapan peringatan berjaya disimpan!",
-
-    // Footer
-    footerTagline: "Menyokong Matlamat SDG 3 — kehidupan sihat dan kesejahteraan untuk semua umur.",
+    notifSuccessUpdate: "Tetapan peringatan berjaya disimpan!"
   },
   zh: {
     appName: "Bloom 绽放",
@@ -544,10 +538,7 @@ export const TRANSLATIONS = {
     notifTimeLabel: "首选时间：",
     notifStatusLabel: "状态：",
     notifEnabledLabel: "启用每日提醒",
-    notifSuccessUpdate: "提醒设置已成功保存！",
-
-    // Footer
-    footerTagline: "支持可持续发展目标 3 — 保障各年龄段人群的健康生活与福祉。",
+    notifSuccessUpdate: "提醒设置已成功保存！"
   },
   ko: {
     // Shared / Generic
@@ -734,10 +725,7 @@ export const TRANSLATIONS = {
     notifTimeLabel: "선호하는 시간:",
     notifStatusLabel: "상태:",
     notifEnabledLabel: "일일 알림 활성화",
-    notifSuccessUpdate: "알림 설정이 저장되었습니다!",
-
-    // Footer
-    footerTagline: "SDG 목표 3 지원 — 모든 연령의 건강한 삶과 웰빙을 위해.",
+    notifSuccessUpdate: "알림 설정이 저장되었습니다!"
   }
 };
 
